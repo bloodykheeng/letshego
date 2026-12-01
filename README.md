@@ -30,8 +30,7 @@ _src/briefing.py ────────────►  briefing.html         
 
 | Path | What it is |
 |---|---|
-| `vercel.json` | Serves `prototype.html` at `/` (a rewrite: no redirect, no flash of a plain page). |
-| `index.html` | Fallback when opened directly: same colour, redirects to `prototype.html` at once. Carries the share-preview tags. |
+| `vercel.json` | Serves `prototype.html` at `/` (a rewrite: no redirect, no flash). There is no `index.html`: Vercel serves an existing file before a rewrite. `prototype.html` carries the share-preview tags. |
 | `prototype.html` | **Generated.** The clickable prototype. Edit the `PROTO` template in `_src/build.py`, not this file. |
 | `web/`, `mobile/` | **Generated** SVG screens. File names come from each screen's title. |
 | `web-dark/`, `mobile-dark/` | **Generated** dark-mode versions of every screen (see `_src/theme.py`). |
